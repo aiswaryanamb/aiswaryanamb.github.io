@@ -1,0 +1,139 @@
+{
+  "name": "Aiswarya Nambiyath",
+  "label": "Synthetic Chemist | M.S. Chemistry Graduate",
+  "image_path": "img/aiswarya.jpg",
+  "contact": {
+    "email": "aiswarya@umn.edu",
+    "phone": "+1-612-251-1123",
+    "location": "Minneapolis, MN"
+  },
+  "summary": "Synthetic chemist with 5+ years of hands-on expertise in reaction design, air-sensitive synthetic techniques, compound purification, and spectral analysis. Skilled in independent research, problem-solving, and data interpretation. Experienced communicator and technical writer with strong expertise in research documentation and preparation of Standard Operating Procedures (SOPs) for laboratory protocols, demonstrating effective collaboration and commitment to safety.",
+  "base_url": "127.0.0.1:5500",
+  "social_links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/aiswarya-nambiyath",
+      "svg_path": "img/linkedin.svg"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "University of Minnesota, Department of Chemistry",
+      "position": "Graduate Teaching Assistant",
+      "url": "",
+      "start_date": "09/2023",
+      "end_date": "05/2025",
+      "summary": "Supervised and guided 60+ undergraduate students in laboratory experiments, ensuring safe lab practices for a guided-inquiry lab focused on understanding basic research principles and techniques.",
+      "highlights": []
+    },
+    {
+      "company": "University of Minnesota, Joint Safety Team",
+      "position": "Community Connections Volunteer",
+      "url": "",
+      "start_date": "01/2025",
+      "end_date": "05/2025",
+      "summary": "Supported student-led safety initiatives across Chemistry and Chemical Engineering departments. Assisted in organizing departmental safety workshops.",
+      "highlights": []
+    }
+  ],
+  "projects": [
+    {
+      "title": "Ti-mediated [2+2] cycloadditions using highly reactive alkynes (Master’s Thesis)",
+      "summary": "Developed and characterized azatitanacyclobutene complexes using air-sensitive Ti-imido complexes via NMR, GC-MS, and SC-XRD.",
+      "url": "",
+      "highlights": [
+        "Investigated ligand steric effects, revealing structure–reactivity relationships for efficient N-heterocycle synthesis (up to 20% yields).",
+        "Work relevant to pharmaceutical applications such as synthesis of statins."
+      ],
+      "images": []
+    },
+    {
+      "title": "Novel umpolung strategies for the synthesis of 1,4-dioxanes (Master’s Thesis)",
+      "summary": "Designed and optimized polarity-reversal synthesis to produce novel dimethyl-1,4-dioxane derivatives from hypervalent iodine reagents.",
+      "url": "",
+      "highlights": [
+        "Achieved high yields of dioxanes (80–90%) and characterized them via FTIR, NMR, and SC-XRD.",
+        "Enabled evaluation for non-linear optical applications in materials science and photonics."
+      ],
+      "images": []
+    },
+    {
+      "title": "Effects of sublethal concentrations of antibiotics on Bacillus subtilis NCIB 3610 (Minor Thesis)",
+      "summary": "Evaluated sublethal antibiotic effects using plating efficiency to distinguish bacteriostatic vs. bactericidal responses in Bacillus subtilis NCIB 3610.",
+      "url": "",
+      "highlights": [
+        "Established that sublethal bacteriostatic antibiotic exposure sustains bacterial proliferation compared to bactericidal antibiotics and controls."
+      ],
+      "images": []
+    },
+    {
+      "title": "Synthesis and reactivity studies of hydroxyamino complexes of first-row late transition metals",
+      "summary": "Executed multistep synthesis of Cu(II) and Ni(II) pyrazole–hydroxyamino benzene sulfonamide complexes using air-sensitive techniques.",
+      "url": "",
+      "highlights": [
+        "Demonstrated selective catalytic oxidation of phenol derivatives by these metal complexes, yielding hydroquinone for green catalysis applications."
+      ],
+      "images": []
+    },
+    {
+      "title": "Biocatalysis and protein binding of copper complexes of chromone thiosemicarbazones",
+      "summary": "Assessed catecholase activity of Cu(II) chromone thiosemicarbazone complexes by observing catechol-to-quinone conversion via UV-Vis spectroscopy.",
+      "url": "",
+      "highlights": [
+        "Investigated protein binding capacity of these complexes using UV-Vis spectroscopy."
+      ],
+      "images": []
+    },
+    {
+      "title": "Colour learning ability in Mycalesis mineus",
+      "summary": "Investigated innate colour preferences and colour learning ability in Mycalesis mineus using food as a stimulus to understand visual learning mechanisms and foraging behavior.",
+      "url": "",
+      "highlights": [
+        "Demonstrated colour learning ability over 4 weeks through experimental evidence."
+      ],
+      "images": []
+    }
+  ],
+  "volunteer_experience": [],
+  "education": [
+    {
+      "institution": "University of Minnesota, Twin Cities",
+      "location": "Minneapolis, MN, USA",
+      "url": "",
+      "degrees": ["Master of Science - Chemistry"],
+      "honors": [],
+      "gpa_cumulative": "3.78",
+      "graduation_date": "05/2025"
+    },
+    {
+      "institution": "Indian Institute of Science Education and Research (IISER)",
+      "location": "Thiruvananthapuram, India",
+      "url": "",
+      "degrees": ["Bachelor of Science and Master of Science in Chemistry with a minor in Biology"],
+      "honors": [],
+      "gpa_cumulative": "3.24",
+      "graduation_date": "05/2023"
+    }
+  ],
+  "skills": [
+    { "name": "Organic and Inorganic Synthesis", "proficiency": 90, "proficiency_label": "Advanced" },
+    { "name": "Air- and Moisture-Sensitive Techniques (Glovebox, Schlenk Line)", "proficiency": 85, "proficiency_label": "Advanced" },
+    { "name": "Spectroscopy (NMR, LCMS, GCMS, FTIR, UV-Vis, SC-XRD)", "proficiency": 90, "proficiency_label": "Advanced" },
+    { "name": "Chromatography, Distillation, Crystallization", "proficiency": 85, "proficiency_label": "Advanced" },
+    { "name": "Microbiological Techniques (Culturing, MIC, Gel Electrophoresis)", "proficiency": 70, "proficiency_label": "Intermediate" },
+    { "name": "Software: ChemDraw, MestreNova, MATLAB, OriginPro, GraphPad Prism, BioRender", "proficiency": 80, "proficiency_label": "Advanced" }
+  ],
+  "interests": [],
+  "languages": [
+    { "language": "English", "fluency": "Full Professional Proficiency" }
+  ],
+  "publications": [
+    {
+      "title": "A Domino Double Umpolung of Alkynoate for the Facile Synthesis of 2,5-Dihydrofurans from α-Hydroxyketones",
+      "authors": "Gourab Mohanty, Haritha S., Aiswarya Nambiyath, Asrukana Das, Ishita Neogi*, and Keshaba N. Parida*",
+      "status": "Manuscript under preparation"
+    }
+  ],
+  "references": []
+}
+
